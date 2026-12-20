@@ -1,0 +1,6 @@
+{
+  "name": "高對比碼表",
+  "description": "專為手機單手操作設計的高對比深色高精度碼表，具備超大等寬數字、即時分段紀錄與觸覺震動回饋。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
