@@ -26,12 +26,12 @@ export function formatStopwatchParts(ms: number): FormattedTimeParts {
   };
 }
 
-export function triggerHapticFeedback(durationMs = 25): void {
+export function triggerHapticFeedback(pattern: number | number[] = 25): void {
   if (typeof navigator === 'undefined' || typeof navigator.vibrate !== 'function') {
     return;
   }
   try {
-    navigator.vibrate(durationMs);
+    navigator.vibrate(pattern);
   } catch {
     // Ignore vibration errors on browsers that restrict haptics.
   }
